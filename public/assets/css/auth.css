@@ -1,7 +1,3 @@
-/* =========================
-   BASIC RESET
-========================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -14,10 +10,6 @@ body {
 }
 
 
-/* =========================
-   MAIN PAGE
-========================= */
-
 .login-page {
 
     position: relative;
@@ -25,7 +17,7 @@ body {
     width: 100%;
     min-height: 100vh;
 
-    background-image: url("hero.jpg");
+    background-image: url("../images/hero.jpg");
 
     background-size: cover;
     background-position: center;
@@ -38,10 +30,6 @@ body {
 }
 
 
-/* =========================
-   DARK OVERLAY
-========================= */
-
 .overlay {
 
     position: absolute;
@@ -53,10 +41,6 @@ body {
     z-index: 1;
 }
 
-
-/* =========================
-   LEFT SECTION
-========================= */
 
 .left-section {
 
@@ -78,10 +62,6 @@ body {
 }
 
 
-/* =========================
-   LOGO
-========================= */
-
 .logo img {
 
     width: 190px;
@@ -91,10 +71,6 @@ body {
     display: block;
 }
 
-
-/* =========================
-   WELCOME CONTENT
-========================= */
 
 .welcome-content {
 
@@ -128,10 +104,6 @@ body {
     margin-bottom: 35px;
 }
 
-
-/* =========================
-   SOCIAL ICONS
-========================= */
 
 .social-icons {
 
@@ -177,10 +149,6 @@ body {
 }
 
 
-/* =========================
-   SAFETY MESSAGE
-========================= */
-
 .safety-message {
 
     display: flex;
@@ -213,10 +181,6 @@ body {
 }
 
 
-/* =========================
-   RIGHT SECTION
-========================= */
-
 .right-section {
 
     position: relative;
@@ -237,10 +201,6 @@ body {
 }
 
 
-/* =========================
-   LOGIN CONTAINER
-========================= */
-
 .login-container {
 
     width: 100%;
@@ -254,10 +214,6 @@ body {
     border-width: 10px;
 }
 
-
-/* =========================
-   LOGIN HEADING
-========================= */
 
 .login-container h2 {
 
@@ -279,10 +235,6 @@ body {
 }
 
 
-/* =========================
-   FORM GROUP
-========================= */
-
 .form-group {
 
     margin-bottom: 25px;
@@ -300,10 +252,6 @@ body {
     margin-bottom: 9px;
 }
 
-
-/* =========================
-   INPUT
-========================= */
 
 .input-box {
 
@@ -365,10 +313,6 @@ body {
 }
 
 
-/* =========================
-   LOGIN OPTIONS
-========================= */
-
 .login-options {
 
     display: flex;
@@ -417,10 +361,6 @@ body {
 }
 
 
-/* =========================
-   LOGIN BUTTON
-========================= */
-
 .login-button {
 
     width: 100%;
@@ -452,10 +392,6 @@ body {
     transform: translateY(-1px);
 }
 
-
-/* =========================
-   DIVIDER
-========================= */
 
 .divider {
 
@@ -491,10 +427,6 @@ body {
 
 
 
-/* =========================
-   SIGN UP
-========================= */
-
 .signup-text {
 
     text-align: center;
@@ -522,10 +454,6 @@ body {
     text-decoration: underline;
 }
 
-
-/* =========================
-   RESPONSIVE
-========================= */
 
 @media (max-width: 900px) {
 
@@ -609,4 +537,23 @@ body {
         display: none;
     }
 
+}
+.password-eye {
+    border: none;
+    background: transparent;
+}
+
+.form-error {
+    margin-bottom: 20px;
+    padding: 12px 15px;
+    border-radius: 5px;
+    background: #b51d25;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .left-section {
+        min-height: auto;
+        gap: 30px;
+    }
 }
